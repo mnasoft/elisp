@@ -23,6 +23,7 @@
 (require 'key-translation)
 (require 'yes-or-no-p)
 (require 'ollama-buddy-setup)
+(require 'rust-mode-setup)
 
 (load "~/elisp/auto-coding-alist.el")
 
